@@ -729,3 +729,18 @@ https://lapse.hackclub.com/timelapse/m_YKxVkk0KLD
 
 
 **Total time spent: 1.01 hours**
+
+# November 4th: finished up a flex, started ANOTHER
+
+today, i finished up the Radio Flex Cable, fixed the board cutouts on all flexes, and started working on the led bar.
+
+**Pictures**
+
+![pic1](./Assets/Devlogs/Pictures/Screenshot_20261104_131149.png)
+![pic2](./Assets/Devlogs/Pictures/Screenshot_20261104_131137.png)
+![pic3](./Assets/Devlogs/Pictures/Screenshot_20261104_131115.png)
+
+**Lapse**
+https://lapse.hackclub.com/timelapse/55yIjBLLKqWL
+
+Total time spent: 1.07 hours
