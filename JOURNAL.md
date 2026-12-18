@@ -744,3 +744,17 @@ today, i finished up the Radio Flex Cable, fixed the board cutouts on all flexes
 https://lapse.hackclub.com/timelapse/55yIjBLLKqWL
 
 Total time spent: 1.07 hours
+
+# December 17th: im back... and finished the LED Bar
+
+hi! i'm back from my hiatus induced from my exams, and have started working on this again! today i worked on finishing up the LED Bar, and allat. it's done, and tmr, i will work on finishing up the rest of the flexes, and then get back to main course: Daughter Boards.
+
+**Pictures**
+
+![pic1](./Assets/Devlogs/Pictures/Screenshot 2026-12-17 at 11.29.54 PM.png)
+
+**Lapse**
+https://lapse.hackclub.com/timelapse/KK9h9hIKxLhD
+https://lapse.hackclub.com/timelapse/2mjdg9GH2qS-
+
+Total time spent: 2.08 hours
